@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>یاری ئینگلیزی – قۆناغی پێنجەم</title>
+<meta name="claude:search" content="Kurdish-language English practice game for a fifth-stage institute exam. Tap an answer to see right or wrong at once. Sections cover reading true/false, word forms, adjectives, for/since, present perfect, tenses and opposites, with small Kurdish translations under each question.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2fc;--card:#fff;--ink:#221a3a;--mute:#6c6585;--line:#ddd6f0;--acc:#6d3df2;--onacc:#fff;--ok:#12805c;--okbg:#d9f5e9;--bad:#c62828;--badbg:#fde3e3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17122b;--card:#221b3d;--ink:#efeaff;--mute:#a79fc4;--line:#3a3160;--acc:#a78bfa;--onacc:#1a1233;--ok:#4ade80;--okbg:#123a2a;--bad:#f87171;--badbg:#46191c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17122b;--card:#221b3d;--ink:#efeaff;--mute:#a79fc4;--line:#3a3160;--acc:#a78bfa;--onacc:#1a1233;--ok:#4ade80;--okbg:#123a2a;--bad:#f87171;--badbg:#46191c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+main{max-width:580px;margin:0 auto;padding:16px 16px 48px}
+button{font:inherit;color:inherit;cursor:pointer}
+.hero{background:var(--acc);color:var(--onacc);border-radius:20px;padding:22px 18px;margin-bottom:18px}
+.hero h1{margin:0;font-size:1.5rem;font-weight:800}
+.hero p{margin:4px 0 0;opacity:.85;font-size:.92rem}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:start;background:var(--card);border:0;border-inline-start:6px solid var(--acc);border-radius:12px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 0 var(--line)}
+.sec b{display:block;direction:ltr;text-align:left;font-size:1rem}
+.sec .ku{margin-top:0}
+.chip{flex:none;background:var(--bg);border-radius:20px;padding:2px 10px;font-size:.8rem;color:var(--mute)}
+.sec:hover,.sec:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.link{background:none;border:0;color:var(--acc);font-weight:600;padding:6px 0}
+.dots{display:flex;gap:3px;margin-bottom:8px}
+.dots i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.dots i.on{background:var(--acc)}.dots i.ok{background:var(--ok)}.dots i.bad{background:var(--bad)}
+.meta{display:flex;justify-content:space-between;color:var(--mute);font-size:.88rem;margin-bottom:12px}
+details{background:var(--card);border-radius:12px;padding:10px 14px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;color:var(--acc)}
+.pass{direction:ltr;text-align:left;margin:8px 0 0}
+.q{direction:ltr;text-align:left;font-size:1.1rem;font-weight:600;background:var(--card);border-radius:14px;padding:16px;margin-bottom:12px;border:2px solid transparent}
+.ku{display:block;direction:rtl;text-align:right;unicode-bidi:plaintext;font-size:.78rem;font-weight:400;color:var(--mute);opacity:.85;margin-top:5px;line-height:1.6}
+.opts{display:grid;gap:9px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{direction:ltr;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 14px}
+.opt:hover:not(:disabled),.opt:focus-visible{border-color:var(--acc);outline:none}
+.opt:disabled{cursor:default}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.opt.bad{background:var(--badbg);border-color:var(--bad);color:var(--ink)}
+.two .opt{text-align:center;font-weight:800}
+.q u{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px;text-decoration-color:var(--acc)}
+.ex{direction:rtl;text-align:right;unicode-bidi:plaintext;background:var(--card);border-inline-start:5px solid var(--acc);border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:.92rem;line-height:1.8}
+.fb{min-height:1.8em;font-weight:800;margin:10px 0}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.next{width:100%;background:var(--acc);color:var(--onacc);border:0;border-radius:12px;padding:12px;font-weight:800}
+.next[hidden]{display:none}
+.score{text-align:center;background:var(--card);border-radius:18px;padding:28px 16px;margin-bottom:14px}
+.score big{display:block;font-size:3rem;font-weight:800;color:var(--acc);direction:ltr}
+.fc{width:100%;min-height:150px;background:var(--card);border:2px dashed var(--acc);border-radius:16px;padding:16px;margin-bottom:12px;direction:ltr;text-align:left}
+.fc .ans{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-weight:600}
+.fc small{display:block;direction:rtl;text-align:right;color:var(--mute);margin-top:10px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const sh=a=>[...a].sort(()=>Math.random()-.5);
+const P=(pre,L)=>()=>L.map(([p,kp,a,ka])=>{const o=sh([[a,ka],...sh(L.filter(x=>x[2]!==a)).slice(0,3).map(x=>[x[2],x[3]])]);return{q:pre+p,kq:kp,o:o.map(x=>x[0]),k:o.map(x=>x[1]),a:o.findIndex(x=>x[0]===a),p:p.trim(),pk:kp,an:a,ak:ka}});
+const M=L=>()=>L.map(([q,kq,o,a])=>({q,kq,o,a}));
+const G=(L,pool)=>()=>L.map(([q,kq,ans])=>{const o=sh([ans,...sh(pool.filter(x=>x!==ans)).slice(0,3)]);return{q,kq,o,a:o.indexOf(ans)}});
+const T=L=>()=>L.map(([q,kq,a])=>({q,kq,o:["True","False"],k:["ڕاست","هەڵە"],a:a?0:1}));
+const C=L=>()=>L.map(([q,kq,a,ka])=>({card:1,q,kq,a,ka}));
+const TENSES=["present simple","past simple","present continuous","present perfect"];
+const FS=["for","since"];
+const SEC=[
+{t:"Reading: Peter Judd",kt:"خوێندنەوە: پیتەر جەد",
+ intro:"Peter Judd joined the army when he was eighteen. He did quite well in everything except shooting. After he had shot at the target nine times and had not hit it once, the officer said, “You are quite hopeless, Peter! Don’t waste your last bullet too! Go behind that wall and shoot yourself with it!” Peter felt ashamed. He went behind the wall, and a few seconds later the others heard the sound of a shot. The officer ran behind the wall anxiously, but Peter was all right. “I am sorry, Sir,” he said, “but I missed again.”",
+ ik:"پیتەر جەد لە هەژدە ساڵیدا چووە ناو سوپا. لە هەموو شتێکدا باش بوو جگە لە تەقەکردن. ئەفسەرەکە پێی گوت دوا فیشەکەکەشت بەفیڕۆ مەدە و بڕۆ لەو دیوارەوە خۆتی پێ بکوژە. پیتەر چوو و دەنگی تەقەیەک هات، بەڵام ئەفسەرەکە دۆزییەوە کە پیتەر هیچی نەبووە و گوتی: ببورە گەورەم، ئەمجارەش نەمپێکا.",
+ f:T([["Peter was good at everything.","پیتەر لە هەموو شتێکدا باش بوو.",0],["One of Peter’s nine bullets hit the target.","یەکێک لە نۆ فیشەکەکەی پیتەر ئامانجەکەی پێکا.",0],["Peter was not good at shooting.","پیتەر لە تەقەکردندا باش نەبوو.",1],["The officer was not pleased with him.","ئەفسەرەکە لێی ڕازی نەبوو.",1],["The officer thought that Peter had shot himself.","ئەفسەرەکە وای زانی پیتەر خۆی کوشتووە.",1]])},
+{t:"Reading: Mr. Hodge",kt:"خوێندنەوە: مستەر هۆدج",
+ intro:"Mr. Hodge was a chicken farmer. He lived in a very hot part of the country, and his hens laid hardly any eggs in the summer. So he decided to put air-conditioning into his chicken-house so that the hens would lay well all through the year and he could earn more money. The owner of the company which sold the air-conditioning thought he might persuade him to buy some for his house too. “Your wife would be much happier and more comfortable then,” he said. But Mr. Hodge was not interested. “My wife does not lay eggs,” he said.",
+ ik:"مستەر هۆدج جووتیاری مریشک بوو. هاوینان لە ناوچەیەکی زۆر گەرمدا مریشکەکانی هیلکەیان نەدەکرد، بۆیە ئەیرکەندیشنی بۆ خانووی مریشکەکان دانا. خاوەنی کۆمپانیاکە ویستی بۆ ماڵەکەشی بیفرۆشێت، بەڵام هۆدج گوتی: ژنەکەم هیلکە ناکات.",
+ f:T([["Mr. Hodge’s chickens laid a lot of eggs when the weather was hot.","مریشکەکانی مستەر هۆدج لە کاتی گەرمادا هیلکەی زۆریان دەکرد.",0],["Mr. Hodge wanted air-conditioning for his chickens.","مستەر هۆدج ئەیرکەندیشنی بۆ مریشکەکانی دەویست.",1],["The owner of the company wanted to sell as much air-conditioning as possible.","خاوەنی کۆمپانیاکە دەیویست تا دەکرێت زۆرترین ئەیرکەندیشن بفرۆشێت.",1],["Mr. Hodge agreed to have air-conditioning in his house too.","مستەر هۆدج ڕازی بوو ئەیرکەندیشن لە ماڵەکەشیدا دابنێت.",0],["Air-conditioning in his house would not bring him more money.","ئەیرکەندیشن لە ماڵەکەیدا پارەی زیاتری بۆ نەدەهێنا.",1]])},
+{t:"Adjective + noun",kt:"ئاوەڵناو + ناو",f:P("Which noun goes with: ",[["homeless","بێ ماڵ","family","خێزان"],["careless","بێ ئاگا","mistake","هەڵە"],["comfortable","ڕێحەت","bed","جێگا"],["industrial","پیشەسازی","area","ناوچە"],["famous","ناودار","actor","ئەکتەر"],["useful","بەسوود","advice","ئامۆژگاری"],["cloudy","هەورن","morning","بەیانی"],["enjoyable","چێژبەخش","party","ئاهەنگ"]])},
+{t:"Verb → noun",kt:"کار ← ناو",f:P("Noun form of: ",[["educate","پەروەردە کردن","education","پەروەردە"],["improve","باشتر کردن","improvement","باشبوون"],["jog","غاردان","jogging","جۆگینگ"],["govern","حوکمڕانی کردن","government","حکومەت"],["spell","هێجی کردن","spelling","ڕێنووس"],["hesitate","دوودڵ بوون","hesitation","دوودڵی"],["arrange","ڕێکخستن","arrangement","ڕێکخستن"]])},
+{t:"Fill the gap: adjectives",kt:"بۆشاییەکە پڕ بکەرەوە: ئاوەڵناو",f:M([
+["You must be very ___ when you drive in wet weather.","دەبێت زۆر ___ بیت کاتێک لە کەشی تەڕدا ئۆتۆمبێل لێدەخوڕیت.",["careful","helpful","useful","incomprehensible"],0],
+["Everyone in my country has heard of her; she is very ___.","هەموو کەسێک لە وڵاتەکەم ناوی بیستووە؛ ئەو زۆر ___ە.",["fashionable","famous","painful","economical"],1],
+["The tourist information office was very ___, and told us everything we needed to know.","نووسینگەی زانیاری گەشتیاری زۆر ___ بوو و هەموو ئەوەی پێویستمان بوو پێی گوتین.",["economical","painful","helpful","industrial"],2],
+["This is a very ___ road. There were three serious accidents on it last year.","ئەمە ڕێگایەکی زۆر ___ە؛ ساڵی ڕابردوو سێ ڕووداوی ترسناک لەسەری ڕوویدا.",["dangerous","inaudible","incomprehensible","stable"],0],
+["It was very ___ when I hit my leg against the corner of that table.","کاتێک قاچم لێدا بە گۆشەی ئەو مێزە زۆر ___ بوو.",["careful","reliable","painful","helpful"],2],
+["This bag is very ___: I take it to work and when I go on holiday.","ئەم جانتایە زۆر ___ە: بۆ کار و بۆ پشووش دەیبەم.",["inexpensive","useful","cautious","steadfast"],1]])},
+{t:"Fill the gap: news report",kt:"بۆشاییەکە پڕ بکەرەوە: هەواڵ",f:G([
+["In his first broadcast on ___ since he won the election, the Prime Minister...","یەکەم پەخشی لە ___ دوای سەرکەوتن لە هەڵبژاردن...","television"],
+["...since he won the ___ last month...","...دوای ئەوەی مانگی ڕابردوو لە ___ دا سەرکەوت...","election"],
+["He promised to make health and ___ his top two priorities.","بەڵێنی دا تەندروستی و ___ بکاتە دوو یەکەمی کارەکانی.","education"],
+["He made a strong attack on the previous ___.","هێرشێکی بەهێزی کردە سەر ___ی پێشوو.","government"],
+["The present ___ of the British economy...","___ی ئێستای ئابووری بەریتانیا...","weakness"],
+["...was caused by their ___ and bad management.","...بەهۆی ___ی ئەوانەوە بوو و بەڕێوەبردنی خراپ.","stupidity"],
+["...their stupidity and bad ___.","...گەمژەیی و ___ی خراپیان.","management"],
+["...a big ___ in the economy by the end of the year.","...___ێکی گەورە لە ئابووریدا تا کۆتایی ساڵ.","improvement"]],
+["improvement","television","weakness","government","election","education","management","stupidity"])},
+{t:"Choose the correct option",kt:"وەڵامی دروست هەڵبژێرە",f:M([
+["Ava can play several musical instruments. She is ___.","ئاڤا دەتوانێت چەندین ئامێری مۆسیقی بژەنێت. ئەو ___ە.",["talented","sensible","painful","practical"],0],
+["My younger sister understands new ideas so quickly; she’s very ___.","خوشکە بچووکەکەم زۆر زوو بیرۆکە نوێیەکان تێدەگات؛ ئەو زۆر ___ە.",["fearful","tolerant","clever","persistent"],2],
+["If Sarah says she’ll do it, then she’ll do it. I ___ her completely.","ئەگەر سارا بڵێت دەیکات، دەیکات. من بە تەواوی ___ی دەکەم.",["anxious","trust","enduring","theoretical"],1],
+["We have never had problems with our TV in ten years; it’s been very ___.","لە دە ساڵدا هەرگیز کێشەمان لەگەڵ تەلەڤزیۆنەکەمان نەبووە؛ زۆر ___ بووە.",["reliable","celebrated","knowledgeable","supportive"],0],
+["The factory is in the ___ part of the city, and it’s not very attractive.","کارگەکە لە بەشی ___ی شارەکەیە و زۆر سەرنجڕاکێش نییە.",["advantageous","legendary","industrial","efficient"],2],
+["The 200 gram bag is only $1.20, so it’s more ___ to buy the larger bag.","کیسە ٢٠٠ گرامییەکە تەنها ١.٢٠ دۆلارە، بۆیە کڕینی ئەوە زیاتر ___ە.",["sympathetic","economical","mistrustful","painful"],1],
+["It’s terrible that there are so many ___ people in a country that is so rich.","ناخۆشە لە وڵاتێکی ئەوەندە دەوڵەمەند ئەوەندە خەڵکی ___ هەبێت.",["homeless","trustworthy","sensitive","competent"],0],
+["Teenagers want to be ___, and wear all the latest styles.","تەمەنلاوان دەیانەوێت ___ بن و نوێترین مۆدێل لەبەر بکەن.",["unintelligible","proficient","fashionable","suspicious"],2],
+["I can’t understand a word of these instructions – they are ___.","یەک وشەی ئەم ڕێنماییانە تێناگەم؛ ئەوان ___ن.",["reliable","incomprehensible","fashionable","consistent"],1],
+["I get very ___ before exams; I need to try and relax a bit more.","پێش تاقیکردنەوە زۆر ___ دەبم؛ دەبێت هەوڵ بدەم زیاتر ئارام بم.",["nervous","functional","inventive","easygoing"],0],
+["My teacher explains things again and never gets angry. He is ___.","مامۆستاکەم شتەکان دووبارە ڕوون دەکاتەوە و هەرگیز توڕە نابێت. ئەو ___ە.",["serious","mean","patient","cruel"],2],
+["My boss is really good at using his imagination to think of new ideas. He is ___.","بەڕێوەبەرەکەم لە بەکارهێنانی خەیاڵ بۆ بیرۆکەی نوێ زۆر باشە. ئەو ___ە.",["concerned","creative","severe","useful"],1]])},
+{t:"Jobs",kt:"پیشەکان",f:P("Make a job: ",[["bus + …","بەس","driver","شۆفێر"],["shop + …","فرۆشگا","manager","بەڕێوەبەر"],["film + …","فیلم","director","دەرهێنەر"],["computer + …","کۆمپیوتەر","operator","کارپێکەر"],["child + …","منداڵ","psychologist","دەروونناس"],["professional + …","پیشەگەر","footballer","یاریزانی تۆپی پێ"]])},
+{t:"for or since",kt:"for یان since",f:M([
+["It’s been raining ___ lunchtime.","لە کاتی نانی نیوەڕۆوە باران دەبارێت.",FS,1],
+["Sarah has lived in Paris ___ 1995.","سارا لە ١٩٩٥ەوە لە پاریس دەژی.",FS,1],
+["Paul has lived in London ___ ten years.","پۆڵ دە ساڵە لە لەندەن دەژی.",FS,0],
+["I am tired of waiting. We have been sitting here ___ an hour.","ماندووم لە چاوەڕوانی. کاتژمێرێکە لێرە دانیشتووین.",FS,0],
+["Kevin has been looking for a job ___ he left school.","کێڤن لەو کاتەوە کە واز لە قوتابخانە هێنا بەدوای کار دەگەڕێت.",FS,1],
+["I haven’t been to a party ___ ages.","ماوەیەکی زۆرە نەچووم بۆ ئاهەنگێک.",FS,0],
+["I haven’t seen him ___ last week.","لە هەفتەی ڕابردووەوە نەمبینیوە.",FS,1],
+["Jane is away. She has been away ___ Friday.","جەین نییە. لە هەینییەوە نییە.",FS,1],
+["It hasn’t rained ___ a few weeks.","چەند هەفتەیەکە باران نەباریوە.",FS,0]])},
+{t:"How long / When",kt:"چەند ماوە / کەی",f:C([
+["It’s raining. (how long?)","باران دەبارێت. (چەند ماوەیە؟)","How long has it been raining?","چەند ماوەیە باران دەبارێت؟"],
+["It’s raining. (when?)","باران دەبارێت. (کەی؟)","When did it start raining?","کەی باران دەستی پێکرد؟"],
+["Kate is learning Japanese. (how long / learn?)","کەیت فێری یابانی دەبێت. (چەند ماوە؟)","How long has Kate been learning Japanese?","کەیت چەند ماوەیە فێری یابانی دەبێت؟"],
+["Kate is learning Japanese. (when / start?)","کەیت فێری یابانی دەبێت. (کەی دەستی پێکرد؟)","When did Kate start learning Japanese?","کەی کەیت دەستی کرد بە فێربوونی یابانی؟"],
+["I know Simon. (how long / you / know?)","سایمۆن دەناسم. (تۆ چەند ماوەیە؟)","How long have you known Simon?","چەند ماوەیە سایمۆن دەناسیت؟"],
+["I know Simon. (when / you / first / meet?)","سایمۆن دەناسم. (یەکەمجار کەی؟)","When did you first meet Simon?","یەکەمجار کەی سایمۆنت بینی؟"],
+["Rebecca and David are married. (how long?)","ڕیبیکا و دەیڤید هاوسەرن. (چەند ماوەیە؟)","How long have they been married?","چەند ماوەیە هاوسەرن؟"],
+["Rebecca and David are married. (when / get?)","ڕیبیکا و دەیڤید هاوسەرن. (کەی؟)","When did they get married?","کەی هاوسەرگیرییان کرد؟"]])},
+{t:"A … is a person who",kt:"… کەسێکە کە",f:P("A person who: ",[["employer","خاوەنکار","employs people","کار بە خەڵک دەدات"],["murderer","کوژەر","kills someone","یەکێک دەکوژێت"],["bank manager","بەڕێوەبەری بانک","manages a bank","بانکێک بەڕێوە دەبات"],["television actor","ئەکتەری تەلەڤزیۆن","performs on TV","لە تەلەڤزیۆن ڕۆڵ دەبینێت"],["translator","وەرگێڕ","translates books and articles","کتێب و وتار وەردەگێڕێت"],["lorry driver","شۆفێری بارهەڵگر","drives a lorry","بارهەڵگر لێدەخوڕێت"],["journalist","ڕۆژنامەنووس","writes articles in newspapers","لە ڕۆژنامە وتار دەنووسێت"],["artist such as Picasso","هونەرمەند وەک پیکاسۆ","paints pictures","وێنە دەکێشێت"]].map(x=>[" "+x[0],x[1],x[2],x[3]]))},
+{t:"Right or wrong?",kt:"ڕاستە یان هەڵە؟",f:C([
+["Do you know about Shilan? She has given up her job.","ئایا شیلانت دەناسیت؟ ئەو واز لە کارەکەی هێناوە.","OK ✓","ڕاستە، هیچ گۆڕانکارییەک ناوێت."],
+["My mother has grown up in Scotland.","دایکم لە سکۆتلەندا گەورە بووە.","My mother grew up in Scotland.","هەڵەیە؛ ڕابردووی سادە دەوێت."],
+["How many plays has Shakespeare written?","شێکسپیر چەند شانۆنامەی نووسیوە؟","How many plays did Shakespeare write?","هەڵەیە؛ ڕابردووی سادە دەوێت."],
+["Ow! I have cut my finger. It’s bleeding.","ئاخ! پەنجەم بڕیوە. خوێن دێت.","OK ✓","ڕاستە، هیچ گۆڕانکارییەک ناوێت."],
+["Drugs have become a big problem everywhere.","ماددە هۆشبەرەکان بوونەتە کێشەیەکی گەورە لە هەموو شوێنێک.","OK ✓","ڕاستە، هیچ گۆڕانکارییەک ناوێت."],
+["The Chinese have invented paper.","چینییەکان کاغەزیان داهێناوە.","The Chinese invented paper.","هەڵەیە؛ ڕابردووی سادە دەوێت."],
+["Where have you been born?","لە کوێ لەدایک بوویت؟","Where were you born?","هەڵەیە؛ ڕابردووی سادە دەوێت."],
+["Mary isn’t at home. She has gone shopping.","مەری لە ماڵ نییە. چووە بۆ بازاڕ.","OK ✓","ڕاستە، هیچ گۆڕانکارییەک ناوێت."]])},
+{t:"Past forms",kt:"شێوەی ڕابردوو",f:M([
+["Mozart ___ (write) more than 600 pieces of music.","مۆزارت زیاتر لە ٦٠٠ پارچە مۆسیقای نووسی.",["wrote","write","written","writed"],0],
+["We couldn’t afford to keep our car, so we ___ (sell) it.","نەمانتوانی ئۆتۆمبێلەکەمان بهێڵینەوە، بۆیە فرۆشتمان.",["sold","sell","selled","sells"],0],
+["Dave ___ (fall) down the stairs this morning and hurt his leg.","دەیڤ ئەمڕۆ بەیانی لە پلیکانەکان کەوت و قاچی بریندار بوو.",["fell","fall","fallen","falled"],0],
+["Ann ___ (spend) a lot of money yesterday.","ئان دوێنێ پارەیەکی زۆری خەرج کرد.",["spent","spend","spended","spends"],0]])},
+{t:"Noun / verb → adjective",kt:"ناو / کار ← ئاوەڵناو",f:P("Adjective form of: ",[["danger","مەترسی","dangerous","مەترسیدار"],["fame","ناوبانگ","famous","ناودار"],["music","مۆسیقا","musical","مۆسیقایی"],["politics","سیاسەت","political","سیاسی"],["emotion","هەست","emotional","هەستیار"],["economics","ئابووری","economical","ئابووریخواز"],["industry","پیشەسازی","industrial","پیشەسازی"],["attract","ڕاکێشان","attractive","ڕاکێش"],["create","دروستکردن","creative","داهێنەر"]])},
+{t:"Which tense?",kt:"کام کات؟",f:M([
+["We haven’t told John the truth yet.","ئێمە هێشتا ڕاستییەکەمان بە جۆن نەگوتووە.",TENSES,3],
+["Julie doesn’t drink tea very often.","جولی زۆرجار چای ناخواتەوە.",TENSES,0],
+["The population of the world is increasing very fast.","دانیشتووانی جیهان زۆر بە خێرایی زیاد دەکات.",TENSES,2],
+["The film wasn’t very good. I didn’t enjoy it much.","فیلمەکە زۆر باش نەبوو. زۆر چێژم لێ وەرنەگرت.",TENSES,1],
+["Lisa has broken her leg.","لیزا قاچی شکاندووە.",TENSES,3],
+["The swimming pool opens at 7:30 every morning.","مەلەوانگەکە هەموو بەیانییەک لە ٧:٣٠ دەکرێتەوە.",TENSES,0]])},
+{t:"Match the sentences",kt:"ڕستەکان بەیەکەوە ببەستەوە",f:P("Which sentence follows? ",[["Please don’t make so much noise.","تکایە ئەوەندە دەنگ مەکە.","I am trying to work.","هەوڵ دەدەم کار بکەم."],["I need to eat something soon.","پێویستە زوو شتێک بخۆم.","I’m getting hungry.","برسیم دەبێت."],["I don’t have anywhere to live right now.","ئێستا شوێنی نیشتەجێبوونم نییە.","I’m looking for an apartment.","بەدوای شوقەیەکدا دەگەڕێم."],["We’re going to get wet.","تەڕ دەبین.","It’s starting to rain.","باران دەستی پێکرد."],["They don’t need their car any more.","چیتر پێویستیان بە ئۆتۆمبێلەکەیان نییە.","They’re trying to sell it.","هەوڵ دەدەن بیفرۆشن."],["It isn’t true what they said.","ئەوەی وتیان ڕاست نییە.","They’re lying.","درۆ دەکەن."]])},
+{t:"Present simple verbs",kt:"کارەکانی کاتی ئێستای سادە",f:G([
+["Tanya ___ German very well.","تانیا زۆر باش ئەڵمانی قسە دەکات.","speaks"],
+["I don’t often ___ coffee.","من زۆرجار قاوە ناخۆمەوە.","drink"],
+["The swimming pool ___ at 7.30 every morning.","مەلەوانگەکە هەموو بەیانییەک لە ٧:٣٠ دەکرێتەوە.","opens"],
+["Bad driving ___ many accidents.","شۆفێری خراپ زۆر ڕووداو دروست دەکات.","causes"],
+["My parents ___ in a very small flat.","دایک و باوکم لە شوقەیەکی زۆر بچووکدا دەژین.","live"],
+["The Olympic Games ___ place every four years.","یارییە ئۆڵۆمپیکەکان هەر چوار ساڵ جارێک ڕوودەدەن.","take"],
+["The Panama Canal ___ the Atlantic and Pacific Oceans.","کەناڵی پاناما ئۆقیانووسی ئەتڵەسی و ئارام دەبەستێتەوە.","connects"]],
+["speaks","drink","opens","causes","live","take","connects"])},
+{t:"Opposites",kt:"دژەکان",f:P("Opposite of: ",[["get on the bus","سواربوونی بەس","get off the bus","دابەزین لە بەس"],["a strong accent","لەهجەی بەهێز","a slight accent","لەهجەی سووک"],["strong coffee","قاوەی بەهێز","weak coffee","قاوەی لاواز"],["a soft voice","دەنگی نەرم","a loud voice","دەنگی بەرز"],["an alcoholic drink","خواردنەوەی ئەلکوهۆلی","a soft drink","خواردنەوەی بێ ئەلکوهۆل"],["tell the truth","ڕاستی وتن","tell a lie","درۆ کردن"],["catch the bus","گرتنی بەس","miss the bus","لێ بەجێمانی بەس"],["sweet wine","شەرابی شیرین","dry wine","شەرابی وشک"]])}
+];
+const FSX=(u,s)=>[u,s?'«'+u+'» خاڵی دەستپێکی کاتە، بۆیە since دەوێت.':'«'+u+'» ماوەیەکی کاتە، بۆیە for دەوێت.'];
+const HL='«how long» بۆ پرسینی ماوەیە و present perfect (have/has + been/known) دەوێت.';
+const WN='«when» بۆ پرسینی کاتێکی دیاریکراوە و ڕابردووی سادە (did start / did meet / did get) دەوێت.';
+const EX={
+0:[['good at everything','دەقەکە دەڵێت پیتەر لە هەموو شتێکدا باش بوو «جگە لە تەقەکردن» (except shooting)، بۆیە ئەم ڕستەیە هەڵەیە.'],['hit the target','پیتەر نۆ جار تەقەی کرد و یەکجاریش نەیپێکا (not hit it once)، بۆیە هەڵەیە.'],['not good at shooting','دەقەکە دەڵێت لە هەموو شتێکدا باش بوو جگە لە تەقەکردن، واتە لە تەقەکردندا باش نەبوو؛ ڕاستە.'],['not pleased','ئەفسەرەکە پێی گوت «You are quite hopeless» (بێ هیوایت)، واتە لێی ڕازی نەبوو؛ ڕاستە.'],['thought','ئەفسەرەکە پرسی «Has that silly man really shot himself?» و بە نیگەرانییەوە ڕایکرد، واتە وای زانی پیتەر خۆی کوشتووە؛ ڕاستە.']],
+1:[['a lot of eggs','دەقەکە دەڵێت لە هاویندا هیلکەیان زۆر کەم دەکرد (hardly any eggs)، نەک زۆر؛ هەڵەیە.'],['air-conditioning for his chickens','هۆدج ئەیرکەندیشنی دانا بۆ خانووی مریشکەکان تا هەموو ساڵ هیلکە بکەن؛ ڕاستە.'],['as much air-conditioning as possible','خاوەنی کۆمپانیاکە ویستی بۆ ماڵەکەشی بیفرۆشێت، واتە دەیویست زۆرترین بفرۆشێت؛ ڕاستە.'],['agreed','هۆدج گوتی «My wife does not lay eggs»، واتە بایەخی پێ نەدا و ڕازی نەبوو؛ هەڵەیە.'],['would not bring him more money','ژنەکەی هیلکە ناکات، بۆیە ئەیرکەندیشن لە ماڵ پارەی زیاتری بۆ نایەنێت؛ ڕاستە.']],
+4:[['wet weather','لە کەشی تەڕدا ئۆتۆمبێل لێخوڕین مەترسیدارە، بۆیە «careful» (وریا) دەگونجێت. helpful، useful و incomprehensible واتایان بۆ ئەم ڕستەیە ناگونجێت.'],['heard of her','کەسێک کە هەمووان ناوی بیستبێت «famous» (ناودار)ە. fashionable = مۆدێل، painful = ئازاربەخش، economical = ماڵپارێز.'],['told us everything','نووسینگەیەک کە هەموو زانیارییەک بدات «helpful» (یارمەتیدەر)ە. painful، economical و industrial ناگونجێن.'],['three serious accidents','ڕێگایەک کە سێ ڕووداوی ترسناکی لەسەر بووبێت «dangerous» (مەترسیدار)ە. inaudible = نابیسترێت، incomprehensible = تێنەگەیشتنی، stable = جێگیر.'],['hit my leg','لێدانی قاچ بە مێز ئازار دەدات، بۆیە «painful» (ئازاربەخش). careful، reliable و helpful ناگونجێن.'],['to work and when I go on holiday','جانتایەک کە بۆ کار و بۆ پشوو بەکاردێت «useful» (بەسوود)ە. inexpensive = هەرزان، cautious = وریا، steadfast = چەسپاو.']],
+5:[['broadcast on','«broadcast on television» واتە پەخش لەسەر تەلەڤزیۆن. ئەمە دەستەواژەیەکی باوە.'],['won the','«win the election» واتە لە هەڵبژاردن سەرکەوتن؛ election = هەڵبژاردن.'],['health and','health و education دوو بواری گرنگی حکومەتن؛ education = پەروەردە.'],['previous','«attack on the previous government» = هێرش بۆ سەر حکومەتی پێشوو؛ government = حکومەت.'],['present','«the present weakness of the economy» = لاوازی ئێستای ئابووری؛ weakness ناوی لاوازییە.'],['caused by their','«caused by their stupidity» = بەهۆی گەمژەیی ئەوانەوە؛ stupidity ناوی گەمژەییە.'],['bad','«bad management» = بەڕێوەبردنی خراپ؛ management ناوی بەڕێوەبردنە.'],['big','«a big improvement» = باشبوونێکی گەورە؛ improvement ناوە و دوای big دێت.']],
+6:[['play several musical instruments','کەسێک چەندین ئامێری مۆسیقی بژەنێت «talented» (بەهرەمەند)ە.'],['understands new ideas so quickly','تێگەیشتنی خێرای بیرۆکە نوێیەکان واتە «clever» (زیرەک).'],['she’ll do it','دەیکات = متمانەی پێ دەکەم؛ «trust» کارە و دوای I دێت (ئاوەڵناوەکانی تر ناگونجێن).'],['never had problems','هەرگیز کێشەی نەبووە = «reliable» (متمانەپێکراو).'],['factory','کارگە لە بەشی «industrial» (پیشەسازی)ی شار دەبێت.'],['only $1.20','کیسە گەورەکە هەرزانترە، بۆیە کڕینی «economical» (ماڵپارێزانە)یە.'],['so rich','لە وڵاتێکی دەوڵەمەند خەڵکی «homeless» (بێ ماڵ) ناخۆشە؛ ئەوانی تر بە واتای ئەم ڕستەیە نایەن.'],['latest styles','لەبەرکردنی نوێترین مۆدێل واتە «fashionable» (مۆدێرن).'],['can’t understand a word','نەتوانیت هیچ وشەیەک تێبگەیت واتە «incomprehensible» (تێنەگەیشتنی).'],['before exams','پێش تاقیکردنەوە دڵەڕاوکێ دەبێت، بۆیە «nervous» (نیگەران).'],['never gets angry','کەسێک هەرگیز توڕە نەبێت «patient» (سەبوور)ە.'],['imagination','بەکارهێنانی خەیاڵ بۆ بیرۆکەی نوێ واتە «creative» (داهێنەر).']],
+8:[FSX('lunchtime',1),FSX('1995',1),FSX('ten years',0),FSX('an hour',0),FSX('he left school',1),FSX('ages',0),FSX('last week',1),FSX('Friday',1),FSX('a few weeks',0)],
+9:[0,1,2,3,4,5,6,7].map(k=>[k%2?'when':'how long',k%2?WN:HL]),
+11:[['has given up','واز هێنان لە کار کاریگەرییەکەی ئێستاش ماوە، بۆیە present perfect (has given up) ڕاستە.'],['has grown up','گەورەبوون لە سکۆتلەندا کاتێکی ڕابردووی تەواوە، بۆیە past simple «grew up» دەوێت.'],['has Shakespeare written','شێکسپیر مردووە و کارەکەی ڕابردووی تەواوە، بۆیە «did ... write» دەوێت.'],['have cut','پەنجە هەر ئێستا بڕاوە و خوێن دێت، بۆیە present perfect ڕاستە.'],['have become','کێشەکە تا ئێستا بەردەوامە، بۆیە present perfect ڕاستە.'],['have invented','داهێنانی کاغەز لە ڕابردوودا تەواو بووە، بۆیە past simple «invented» دەوێت.'],['have you been born','لەدایکبوون کاتێکی دیاریکراوی ڕابردووە، بۆیە «were you born» دەوێت.'],['has gone','مەری ئێستا لە ماڵ نییە چونکە چووە بۆ بازاڕ، بۆیە present perfect ڕاستە.']],
+12:[['(write)','write کارێکی ناڕێکە و ڕابردووەکەی «wrote»یە. written ڕابردووی تەواوە و writed بوونی نییە.'],['(sell)','sell کارێکی ناڕێکە و ڕابردووەکەی «sold»ە؛ selled بوونی نییە.'],['(fall)','fall کارێکی ناڕێکە و ڕابردووەکەی «fell»ە؛ fallen ڕابردووی تەواوە و falled بوونی نییە.'],['(spend)','spend کارێکی ناڕێکە و ڕابردووەکەی «spent»ە؛ spended بوونی نییە.']],
+14:[['haven’t told','have/has + ڕابردووی تەواوی کار (told) = present perfect، و yet نیشانەیەتی.'],['doesn’t drink','does/doesn’t + کاری بنەڕەت = present simple، و very often نیشانەیەتی.'],['is increasing','is/are + ing = present continuous، چونکە گۆڕانێکە ئێستا ڕوودەدات.'],['wasn’t','wasn’t/didn’t ڕابردووی سادەن؛ فیلمەکە ڕابردووە و تەواو بووە.'],['has broken','has + broken (ڕابردووی تەواو) = present perfect؛ ئەنجامەکەی ئێستا دیارە.'],['opens','کاری سادە + every morning = present simple (کاری ڕۆتینی).']],
+16:[['Tanya','فاعیل تاک (Tanya = she) بۆیە کارەکە -s وەردەگرێت: speaks.'],['don’t often','دوای don’t کاری بنەڕەت دێت بێ -s: drink.'],['swimming pool','فاعیل تاک (it) بۆیە -s: opens.'],['Bad driving','فاعیل تاک (it) بۆیە -s: causes.'],['My parents','فاعیل کۆ (they) بۆیە بێ -s: live.'],['Olympic Games','فاعیل کۆ (they) بۆیە بێ -s: take.'],['Canal','فاعیل تاک (it) بۆیە -s: connects.']]
+};
+const TPL={
+2:'«{a}» ({ka}) لەگەڵ «{p}» ({kp}) دەگونجێت. ئەو ناوانەی تر لەگەڵ ئەم ئاوەڵناوە مانایەکی دروست نادەن.',
+3:'ناوی کاری «{p}» ({kp}) دەبێتە «{a}» ({ka}). ئەوانی تر ناوی کارەکانی ترن.',
+7:'«{p}» + «{a}» ({kp} + {ka}) پیشەیەکی تەواو دروست دەکات. ئەوانی تر لەگەڵ ئەم وشەیە پیشە نابن.',
+10:'«{p}» ({kp}) ئەو کەسەیە کە «{a}» ({ka}). ئەوانی تر کاری کەسانی ترن.',
+13:'ئاوەڵناوی «{p}» ({kp}) دەبێتە «{a}» ({ka}). ئەوانی تر ئاوەڵناوی وشەکانی ترن.',
+15:'«{a}» ({ka}) دەبێتە دوای «{p}» ({kp}) چونکە هەمان بابەت دەگەیەنن. ئەوانی تر ناگونجێن.',
+17:'دژی «{p}» ({kp}) «{a}»ە ({ka}). ئەوانی تر دژی ئەم دەستەواژەیە نین.'
+};
+const app=document.getElementById("app");
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const fa=n=>n.toLocaleString("ckb-IQ-u-nu-arab");
+const kuSpan=t=>t?el("span","ku",t):null;
+function home(){
+ app.innerHTML="";
+ const h=el("div","hero");h.append(el("h1","","یاری ئینگلیزی – قۆناغی ٥"),el("p","","بەشێک هەڵبژێرە، وەڵامێک دەستنیشان بکە و دەستبەجێ دەزانیت ڕاستە یان هەڵە."));
+ app.append(h);
+ SEC.forEach((s,i)=>{
+  const b=el("button","sec");const d=document.createElement("div");
+  const t=el("b","",s.t);d.append(t,kuSpan(s.kt));
+  b.append(d,el("span","chip",fa(s.f().length)+" پرسیار"));
+  b.onclick=()=>run(i);app.append(b);
+ });
+}
+function run(si){
+ const S=SEC[si],items=S.f();let i=0,s=0;
+ items.forEach((it,k)=>{const x=(EX[si]||[])[k];if(x){it.u=x[0];it.e=x[1]}else if(TPL[si]&&it.p){it.u=it.p;it.e=TPL[si].replace(/\{(\w+)\}/g,(m,n)=>({p:it.p,kp:it.pk,a:it.an,ka:it.ak})[n])}});const st=items.map(()=>"");
+ function bar(){const d=el("div","dots");items.forEach((_,k)=>d.append(el("i",k===i&&!st[k]?"on":st[k])));return d}
+ function show(){
+  app.innerHTML="";
+  const top=el("div","top");const back=el("button","link","← گەڕانەوە");back.onclick=home;top.append(back,el("b","",S.t));app.append(top);
+  app.append(bar());
+  const meta=el("div","meta");meta.append(el("span","","پرسیار "+fa(i+1)+" لە "+fa(items.length)),el("span","","ئەنجام: "+fa(s)));app.append(meta);
+  if(S.intro&&!items[i].card){const dt=document.createElement("details");const sm=el("summary","","خوێندنەوەی دەقەکە");dt.append(sm,el("p","pass",S.intro));dt.append(kuSpan(S.ik));app.append(dt)}
+  const d=items[i];const q=el("div","q");const ui=d.u?d.q.indexOf(d.u):-1;if(ui<0)q.append(d.q);else q.append(d.q.slice(0,ui),el("u","",d.u),d.q.slice(ui+d.u.length));q.append(kuSpan(d.kq));app.append(q);
+  const nx=el("button","next",i+1<items.length?"پرسیاری دواتر":"بینینی ئەنجام");nx.onclick=()=>{i++;i<items.length?show():end()};
+  if(d.card){
+   const c=el("button","fc");c.append(el("small","","کلیک بکە بۆ پیشاندانی وەڵام"));
+   c.onclick=()=>{if(c.querySelector(".ans"))return;c.querySelector("small").remove();const a=el("div","ans",d.a);a.append(kuSpan(d.ka));c.append(a);if(d.e)c.append(el("div","ku",d.e));nx.hidden=false;st[i]="on"};
+   nx.hidden=true;app.append(c,nx);return;
+  }
+  const g=el("div","opts"+(d.o.length===2?" two":""));const fb=el("div","fb");const ex=el("div","ex");ex.hidden=true;nx.hidden=true;const bs=[];
+  d.o.forEach((t,k)=>{const b=el("button","opt",t);if(d.k&&d.k[k])b.append(kuSpan(d.k[k]));
+   b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[d.a].classList.add("ok");const good=k===d.a;if(good)s++;else b.classList.add("bad");
+    st[i]=good?"ok":"bad";fb.className="fb "+(good?"ok":"bad");fb.textContent=good?"✓ ڕاستە! ئافەرین":"✗ هەڵەیە، وەڵامی ڕاست بە سەوزی دیاری کراوە";if(d.e){ex.textContent=(good?"":"«"+t+(d.k&&d.k[k]?" ("+d.k[k]+")":"")+"» ڕاست نییە. ")+"وەڵامی ڕاست «"+d.o[d.a]+"»ە. "+d.e;ex.hidden=false}nx.hidden=false;nx.focus()};
+   bs.push(b);g.append(b)});
+  app.append(g,fb,ex,nx);
+ }
+ function end(){
+  app.innerHTML="";
+  const scored=items.filter(x=>!x.card).length;
+  const c=el("div","score");
+  if(scored){const pct=Math.round(s/scored*100);c.append(el("div","","ئەنجامی کۆتایی"),el("big","",s+" / "+scored),el("div","",pct>=80?"نایابە! 🎉":pct>=50?"باشە، دووبارە هەوڵ بدە":"پێویستە زیاتر بخوێنیتەوە"))}
+  else c.append(el("big","","✓"),el("div","","هەموو کارتەکانت بینی"));
+  const r=el("button","next","دووبارە یاری بکە");r.onclick=()=>run(si);
+  const h=el("button","link","← گەڕانەوە بۆ سەرەکی");h.onclick=home;
+  app.append(c,r,h);
+ }
+ show();
+}
+home();
+</script>
+</body>
+</html>
